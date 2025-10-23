@@ -1,0 +1,50 @@
+
+body{
+    border-radius: 10px;
+    border-style: solid;
+    padding:10px;
+    margin: 10px 150px;
+    text-align: center;
+}
+.menu{
+    margin-left: 350px;
+    margin-top: -50px;
+}
+.addfri{
+    margin-right: 100%;
+    
+} 
+#font{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#c1{
+    margin-top: -10px;
+}
+#c2{
+    margin: -60px 30px 0px 300px;
+    border-style: solid;
+    border-radius: 5px;
+    padding: -10px;
+    height: 30px;
+    width: 70px;
+    text-align: center; 
+    place-content: center;
+    background-color: antiquewhite;
+}
+#c3{
+    margin-top: 5px;
+    color: rgb(120, 113, 103);
+}
+#c4{ 
+    margin-right: 230px;
+}
+#c5{
+    margin-top: -61px;
+
+}#c6{
+    margin-left: 240px;
+    margin-top: -61px;
+}
+.profile.plus{
+    background-color: aqua;
+}

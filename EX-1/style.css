@@ -1,0 +1,53 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+.First{
+    background-color: white;
+    margin: 0px 100px 0px 100px;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+#First1{
+    background-color: rgb(9, 127, 102);
+    border-radius: 10px;
+    padding: 5px;
+    color: white;
+}
+#First1:hover{
+    color: black;
+    background-color: aliceblue;
+}
+.Second{
+    background-color: white;
+    padding: 20px;
+    margin: 30px 100px ;
+    border-radius: 10px;
+
+}
+#Second2{
+    background-color: rgb(250, 185, 5);
+    border-radius: 30px;
+    padding: 7px;
+}
+#Second2:hover{
+    background-color: aliceblue;
+    color: rgb(9, 9, 9);
+}
+.Third{
+    background-color: white;
+    margin: 30px 100px;
+    border-radius: 5px;
+    padding: 20px;
+}
+#Third3{
+    background-color: rgb(136, 17, 163);
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+#Third3:hover{
+    background-color: aliceblue;
+    color: black;
+}
